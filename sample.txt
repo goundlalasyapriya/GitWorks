@@ -4,3 +4,5 @@ It is used for testing Git add and commit.
 Each line represents a simple change.
 Git tracks changes line by line.
 End of sample.
+This line is from feature-test branch
+Change from copy1 branch
