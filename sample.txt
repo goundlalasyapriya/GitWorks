@@ -1,0 +1,6 @@
+
+This is a sample text file.
+It is used for testing Git add and commit.
+Each line represents a simple change.
+Git tracks changes line by line.
+End of sample.
